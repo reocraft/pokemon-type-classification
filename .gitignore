@@ -1,0 +1,7 @@
+# Re-created by the scripts in src/
+data/raw/
+data/images/
+data/features.csv
+__pycache__/
+.DS_Store
+models/

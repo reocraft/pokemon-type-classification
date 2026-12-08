@@ -1,0 +1,63 @@
+=== full
+variant=full: 1832 features, 1025 Pokémon, 5 outer folds
+fold 0: test macro-F1 0.244, micro-F1 0.301, threshold 0.12, 174s, best {'pre__hog_pca__n_components': 50, 'rf__max_depth': 15, 'rf__max_features': 'sqrt', 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 1: test macro-F1 0.188, micro-F1 0.254, threshold 0.12, 169s, best {'pre__hog_pca__n_components': 50, 'rf__max_depth': 15, 'rf__max_features': 'sqrt', 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 2: test macro-F1 0.257, micro-F1 0.318, threshold 0.12, 178s, best {'pre__hog_pca__n_components': 25, 'rf__max_depth': None, 'rf__max_features': 0.3, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 3: test macro-F1 0.245, micro-F1 0.290, threshold 0.12, 171s, best {'pre__hog_pca__n_components': 50, 'rf__max_depth': 15, 'rf__max_features': 'sqrt', 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 4: test macro-F1 0.266, micro-F1 0.325, threshold 0.02, 168s, best {'pre__hog_pca__n_components': 25, 'rf__max_depth': None, 'rf__max_features': 'sqrt', 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+
+group permutation importance (averaged over outer test folds):
+    group  n_features  macro_f1_drop_mean  macro_f1_drop_std  micro_f1_drop_mean  micro_f1_drop_std
+    color          29               0.118              0.028               0.132              0.028
+intensity          12               0.026              0.027               0.015              0.020
+    shape          16               0.019              0.014               0.018              0.013
+      hog        1764               0.007              0.019               0.008              0.018
+  texture          11               0.006              0.014               0.003              0.013
+
+pooled over all Pokémon            (mean ± SD across outer folds)
+  micro_f1               0.298      (0.298 ± 0.028)
+  macro_f1               0.241      (0.240 ± 0.030)
+  macro_ap               0.227      (0.269 ± 0.020)
+  exact_match            0.038      (0.038 ± 0.012)
+  at_least_one_correct   0.488      (0.488 ± 0.044)
+
+results saved to /Users/reosaito/sta370/final_project/results/rf_full
+=== grayscale
+variant=grayscale: 1803 features, 1025 Pokémon, 5 outer folds
+fold 0: test macro-F1 0.131, micro-F1 0.201, threshold 0.02, 161s, best {'pre__hog_pca__n_components': 50, 'rf__max_depth': None, 'rf__max_features': 0.1, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 1: test macro-F1 0.133, micro-F1 0.191, threshold 0.14, 163s, best {'pre__hog_pca__n_components': 50, 'rf__max_depth': 15, 'rf__max_features': 0.3, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 2: test macro-F1 0.136, micro-F1 0.186, threshold 0.02, 157s, best {'pre__hog_pca__n_components': 25, 'rf__max_depth': 15, 'rf__max_features': 'sqrt', 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 3: test macro-F1 0.139, micro-F1 0.189, threshold 0.12, 164s, best {'pre__hog_pca__n_components': 50, 'rf__max_depth': 15, 'rf__max_features': 0.3, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 4: test macro-F1 0.196, micro-F1 0.244, threshold 0.12, 156s, best {'pre__hog_pca__n_components': 25, 'rf__max_depth': None, 'rf__max_features': 0.1, 'rf__min_samples_leaf': 3, 'rf__n_estimators': 500}
+
+group permutation importance (averaged over outer test folds):
+    group  n_features  macro_f1_drop_mean  macro_f1_drop_std  micro_f1_drop_mean  micro_f1_drop_std
+intensity          12               0.042              0.022               0.040              0.026
+    shape          16               0.026              0.020               0.031              0.020
+      hog        1764               0.018              0.015               0.026              0.015
+  texture          11               0.014              0.017               0.016              0.021
+
+pooled over all Pokémon            (mean ± SD across outer folds)
+  micro_f1               0.202      (0.202 ± 0.024)
+  macro_f1               0.151      (0.147 ± 0.028)
+  macro_ap               0.142      (0.177 ± 0.005)
+  exact_match            0.017      (0.017 ± 0.010)
+  at_least_one_correct   0.336      (0.336 ± 0.042)
+
+results saved to /Users/reosaito/sta370/final_project/results/rf_grayscale
+=== color_only
+variant=color_only: 29 features, 1025 Pokémon, 5 outer folds
+fold 0: test macro-F1 0.261, micro-F1 0.312, threshold 0.14, 44s, best {'rf__max_depth': None, 'rf__max_features': 0.1, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 1: test macro-F1 0.203, micro-F1 0.239, threshold 0.16, 43s, best {'rf__max_depth': 15, 'rf__max_features': 'sqrt', 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 2: test macro-F1 0.231, micro-F1 0.289, threshold 0.14, 42s, best {'rf__max_depth': 15, 'rf__max_features': 0.1, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 3: test macro-F1 0.260, micro-F1 0.308, threshold 0.1, 42s, best {'rf__max_depth': None, 'rf__max_features': 0.1, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+fold 4: test macro-F1 0.243, micro-F1 0.292, threshold 0.02, 42s, best {'rf__max_depth': 15, 'rf__max_features': 0.1, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 500}
+
+pooled over all Pokémon            (mean ± SD across outer folds)
+  micro_f1               0.288      (0.288 ± 0.029)
+  macro_f1               0.240      (0.240 ± 0.024)
+  macro_ap               0.219      (0.260 ± 0.034)
+  exact_match            0.033      (0.033 ± 0.015)
+  at_least_one_correct   0.476      (0.476 ± 0.055)
+
+results saved to /Users/reosaito/sta370/final_project/results/rf_color_only
