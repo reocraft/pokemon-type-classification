@@ -1,0 +1,7 @@
+comparison,meaning,macro_f1_difference,ci95_low,ci95_high,share_of_resamples_above_0
+CNN color − RF full,"deep learning vs. features, with color",0.08218880242445523,0.055806566190078497,0.1071961073817011,1.0
+CNN grayscale − RF grayscale,"deep learning vs. features, without color",0.07929015453644456,0.05427077362315177,0.10219388507213216,1.0
+CNN grayscale − RF full,grayscale CNN vs. full RF,-0.010808265183294224,-0.03708608234057068,0.0158828476541876,0.2175
+RF full − RF grayscale,"effect of color, RF",0.09009841971973878,0.06755350688124803,0.11131747770266677,1.0
+CNN color − CNN grayscale,"effect of color, CNN",0.09299706760774945,0.06543100503577975,0.1183622912420615,1.0
+RF full − RF color only,what non-color features add to the RF,0.001023769095716831,-0.019626852498072216,0.020902211611927214,0.509

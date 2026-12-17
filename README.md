@@ -32,7 +32,14 @@ python src/train_rf.py --variant color_only
 
 python src/train_cnn.py --variant color      # ~5-10 min each on an Apple-silicon GPU
 python src/train_cnn.py --variant grayscale
+
+python src/make_figures.py    # ~1 min; figures/ and figures/tables/ from results/
 ```
+
+The training scripts must have been run (or `results/` used as committed) before
+`make_figures.py`. Optional walkthrough: `notebooks/rf_walkthrough.ipynb` runs the
+random forest grid search, threshold choice and test evaluation for one outer fold,
+step by step with plots (~3 min).
 
 ## Files
 
@@ -45,6 +52,10 @@ python src/train_cnn.py --variant grayscale
 | `src/baselines.py` | Prevalence and random baselines (no image information) |
 | `src/train_rf.py` | Nested CV: inner grid search and threshold tuning, outer-fold evaluation, grouped permutation importance |
 | `src/train_cnn.py` | Fine-tunes a pretrained ResNet-18 on the same outer folds; inner fold 0 is the validation set for early stopping and threshold choice |
+| `src/make_figures.py` | All report and presentation figures (`figures/fig*.png/.pdf`) and summary tables (`figures/tables/*.csv/.md`), including the paired cluster bootstrap |
+| `src/plot_cv_diagram.py` | Diagram of the nested cross-validation design (`figures/nested_cv.png`) |
+| `notebooks/rf_walkthrough.ipynb` | Step-by-step random forest grid search and evaluation for one outer fold |
+| `report/` | Final report |
 
 ## Random forest variants
 
